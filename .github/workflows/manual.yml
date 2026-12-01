@@ -21,12 +21,12 @@ jobs:
           pip install -r requirements.txt
           pip install pyinstaller
 
-      - name: Build EXE
+      - name: Build single EXE
         run: |
-          build_exe.bat
+          pyinstaller --clean --noconfirm --onefile --console --name pdf_extract pdf_extract.py
 
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
         with:
           name: pdf_extract-exe
-          path: dist/*.exe
+          path: dist/pdf_extract.exe
