@@ -31,4 +31,4 @@ if exist "dist\pdf_extract.exe" (
 )
 echo Проверка запуска:  dist\pdf_extract.exe ваш_файл.pdf out.txt
 echo ============================================================
-pause
+
